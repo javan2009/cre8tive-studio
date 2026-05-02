@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Get in touch with Cre8tive Studio. We'd love to hear about your project and discuss how we can help bring your vision to life." />
+  <title>Contact Us | Cre8tive Studio</title>
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ PRELOADER ============ -->
+  <div id="preloader">
+    <div class="preloader-logo">Cre<span>8</span>tive Studio</div>
+    <div class="preloader-bar"><div class="preloader-fill"></div></div>
+  </div>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Cre<span>8</span>tive Studio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3">
+            <a class="btn-primary-custom" href="contact.html">Get In Touch</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ PAGE HERO ============ -->
+  <section class="about-hero">
+    <div class="container text-center">
+      <div class="reveal">
+        <p class="hero-eyebrow" style="justify-content:center">Let's Talk</p>
+        <h1 class="page-hero-title">Get In Touch</h1>
+        <p class="page-hero-sub">We're just a message away. Let's start something great.</p>
+        <div class="breadcrumb-custom justify-content-center">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span style="color:rgba(255,255,255,0.7)">Contact</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT FORM & INFO ============ -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="row g-5">
+
+        <!-- LEFT: Contact Form -->
+        <div class="col-lg-7 reveal-left">
+          <div class="contact-form-wrap">
+            <h3>Send Us a Message</h3>
+            <p class="sub">Fill in the form below and we'll get back to you within 24 hours.</p>
+
+            <!-- Success Banner -->
+            <div class="form-success-banner" id="formSuccess" role="alert">
+              <i class="fas fa-check-circle" style="font-size:1.3rem"></i>
+              <span><strong>Message sent successfully!</strong> We'll be in touch within 24 hours.</span>
+            </div>
+
+            <form id="contactForm" novalidate>
+              <div class="row g-4">
+                <!-- Full Name -->
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <label class="form-label" for="name">Full Name <span style="color:var(--accent)">*</span></label>
+                    <input
+                      type="text"
+                      id="name"
+                      name="name"
+                      class="form-control-custom"
+                      placeholder="e.g. Kasun Perera"
+                      autocomplete="name"
+                    />
+                    <p class="error-msg" id="nameError"></p>
+                  </div>
+                </div>
+                <!-- Email -->
+                <div class="col-md-6">
+                  <div class="form-group">
+                    <label class="form-label" for="email">Email Address <span style="color:var(--accent)">*</span></label>
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      class="form-control-custom"
+                      placeholder="e.g. kasun@example.com"
+                      autocomplete="email"
+                    />
+                    <p class="error-msg" id="emailError"></p>
+                  </div>
+                </div>
+                <!-- Subject -->
+                <div class="col-12">
+                  <div class="form-group">
+                    <label class="form-label" for="subject">Subject</label>
+                    <input
+                      type="text"
+                      id="subject"
+                      name="subject"
+                      class="form-control-custom"
+                      placeholder="e.g. Website Design Project"
+                    />
+                  </div>
+                </div>
+                <!-- Service Interest -->
+                <div class="col-12">
+                  <div class="form-group">
+                    <label class="form-label" for="service">Service Interest</label>
+                    <select id="service" name="service" class="form-control-custom" style="cursor:pointer">
+                      <option value="" disabled selected>— Select a service —</option>
+                      <option>Branding &amp; Identity</option>
+                      <option>Web Design &amp; Development</option>
+                      <option>Digital Marketing</option>
+                      <option>Social Media Management</option>
+                      <option>UI/UX Design</option>
+                      <option>Content Creation</option>
+                      <option>Other / Not Sure</option>
+                    </select>
+                  </div>
+                </div>
+                <!-- Message -->
+                <div class="col-12">
+                  <div class="form-group">
+                    <label class="form-label" for="message">Your Message <span style="color:var(--accent)">*</span></label>
+                    <textarea
+                      id="message"
+                      name="message"
+                      class="form-control-custom"
+                      placeholder="Tell us about your project, goals, timeline, and budget…"
+                      rows="5"
+                    ></textarea>
+                    <p class="error-msg" id="messageError"></p>
+                    <p id="charCount" style="font-size:0.8rem;color:var(--text-muted);margin-top:5px;text-align:right"></p>
+                  </div>
+                </div>
+                <!-- Submit -->
+                <div class="col-12">
+                  <button type="submit" class="btn-primary-custom w-100" style="border:none;cursor:pointer;font-size:1rem;">
+                    <i class="fas fa-paper-plane me-2"></i>Send Message
+                  </button>
+                  <p style="font-size:0.8rem;color:var(--text-muted);margin-top:12px;text-align:center">
+                    <i class="fas fa-lock me-1"></i>Your information is 100% secure and will never be shared.
+                  </p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- RIGHT: Contact Info -->
+        <div class="col-lg-5 reveal-right">
+          <div class="contact-info-wrap">
+            <h3>Contact Information</h3>
+            <p class="sub">Reach out through any of the channels below or visit our studio.</p>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="info-text">
+                <h5>Our Studio</h5>
+                <p>No. 45, Galle Road, Colombo 03<br>Western Province, Sri Lanka</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+              <div class="info-text">
+                <h5>Phone / WhatsApp</h5>
+                <p><a href="tel:+94112345678">+94 11 234 5678</a><br><a href="tel:+94771234567">+94 77 123 4567</a></p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fas fa-envelope"></i></div>
+              <div class="info-text">
+                <h5>Email Us</h5>
+                <p><a href="mailto:hello@cre8tivestudio.com">hello@cre8tivestudio.com</a><br><a href="mailto:projects@cre8tivestudio.com">projects@cre8tivestudio.com</a></p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon"><i class="fas fa-clock"></i></div>
+              <div class="info-text">
+                <h5>Working Hours</h5>
+                <p>Monday – Friday: 9:00 AM – 6:00 PM<br>Saturday: 10:00 AM – 2:00 PM</p>
+              </div>
+            </div>
+
+            <!-- Social Links -->
+            <p style="font-weight:600;color:var(--primary);font-size:0.88rem;letter-spacing:1px;text-transform:uppercase;margin-bottom:12px;margin-top:10px">Follow Us</p>
+            <div class="social-links-contact">
+              <a href="#" aria-label="Facebook" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" aria-label="Instagram" title="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" aria-label="LinkedIn" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Behance" title="Behance"><i class="fab fa-behance"></i></a>
+              <a href="#" aria-label="Twitter" title="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+
+            <!-- Map Placeholder -->
+            <div class="map-wrap mt-4">
+              <a href="https://www.google.com/maps?q=Colombo+03,+Sri+Lanka" target="_blank" rel="noopener">
+                <i class="fas fa-map-marked-alt"></i>
+                <span>No. 45, Galle Road, Colombo 03<br>
+                <small style="color:var(--accent)">Click to view on Google Maps →</small></span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section style="background:var(--light-bg);padding:80px 0;">
+    <div class="container">
+      <div class="section-title">
+        <div class="eyebrow reveal">FAQ</div>
+        <h2 class="reveal reveal-delay-1">Frequently Asked Questions</h2>
+        <div class="title-line reveal reveal-delay-2"></div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="accordion" id="faqAccordion">
+
+            <div class="accordion-item border-0 mb-3" style="border-radius:12px;overflow:hidden;box-shadow:0 2px 15px rgba(0,0,0,0.06);">
+              <h2 class="accordion-header">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" style="font-weight:600;color:var(--primary);background:var(--white)">
+                  How long does a typical project take?
+                </button>
+              </h2>
+              <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                <div class="accordion-body" style="color:var(--text-muted)">
+                  Project timelines vary based on scope. A simple 4-page website typically takes 2–3 weeks. A full branding + website package usually takes 4–6 weeks. We'll provide a detailed timeline during our initial consultation.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item border-0 mb-3" style="border-radius:12px;overflow:hidden;box-shadow:0 2px 15px rgba(0,0,0,0.06);">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" style="font-weight:600;color:var(--primary);background:var(--white)">
+                  What information do you need to get started?
+                </button>
+              </h2>
+              <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body" style="color:var(--text-muted)">
+                  We'll need your business overview, target audience, competitors, goals, any existing brand assets, and your budget range. The more context you provide, the better we can tailor our proposal.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item border-0 mb-3" style="border-radius:12px;overflow:hidden;box-shadow:0 2px 15px rgba(0,0,0,0.06);">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" style="font-weight:600;color:var(--primary);background:var(--white)">
+                  Do you offer ongoing maintenance?
+                </button>
+              </h2>
+              <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body" style="color:var(--text-muted)">
+                  Yes! We offer monthly maintenance packages that include content updates, security monitoring, performance optimisation, and technical support. Ask us about our retainer options.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item border-0 mb-3" style="border-radius:12px;overflow:hidden;box-shadow:0 2px 15px rgba(0,0,0,0.06);">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" style="font-weight:600;color:var(--primary);background:var(--white)">
+                  What are your payment terms?
+                </button>
+              </h2>
+              <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                <div class="accordion-body" style="color:var(--text-muted)">
+                  We typically require a 50% deposit to begin work, with the remaining 50% due upon project completion. For larger projects, we can arrange milestone-based payment schedules.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <div class="footer-brand">Cre<span>8</span>tive Studio</div>
+          <p class="footer-desc">Award-winning creative agency specialising in branding, web design, and digital marketing since 2019.</p>
+          <div class="footer-social mt-4">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="Behance"><i class="fab fa-behance"></i></a>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-2">
+          <p class="footer-heading">Navigate</p>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <p class="footer-heading">Services</p>
+          <ul class="footer-links">
+            <li><a href="services.html">Branding &amp; Identity</a></li>
+            <li><a href="services.html">Web Design</a></li>
+            <li><a href="services.html">Digital Marketing</a></li>
+            <li><a href="services.html">UI/UX Design</a></li>
+            <li><a href="services.html">Social Media</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <p class="footer-heading">Contact Us</p>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@cre8tivestudio.com"><i class="fas fa-envelope me-2" style="color:var(--accent)"></i>hello@cre8tivestudio.com</a></li>
+            <li><a href="tel:+94112345678"><i class="fas fa-phone me-2" style="color:var(--accent)"></i>+94 11 234 5678</a></li>
+            <li><span style="color:rgba(255,255,255,0.5)"><i class="fas fa-map-marker-alt me-2" style="color:var(--accent)"></i>No. 45, Galle Road, Colombo 03</span></li>
+          </ul>
+        </div>
+      </div>
+      <hr class="footer-divider" />
+      <p class="footer-copy">© 2025 <span>Cre8tive Studio</span>. All rights reserved. Built with ❤ using HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <button id="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+
+  <!-- Extra: Character counter for message textarea -->
+  <script>
+    const msgArea  = document.getElementById('message');
+    const charCount = document.getElementById('charCount');
+    if (msgArea && charCount) {
+      msgArea.addEventListener('input', () => {
+        const len = msgArea.value.length;
+        charCount.textContent = len < 20
+          ? `${20 - len} more characters needed`
+          : `${len} characters ✓`;
+        charCount.style.color = len < 20 ? '#e74c3c' : '#27ae60';
+      });
+    }
+  </script>
+</body>
+</html>
